@@ -1,0 +1,181 @@
+{
+  "categories": [],
+  "brands": [
+    {
+      "id": "brand-canon",
+      "name": "Canon",
+      "slug": "canon",
+      "description": "Leading Pakistani manufacturer of instant gas geysers, electric storage heaters, and ceramic room heaters.",
+      "is_active": true
+    },
+    {
+      "id": "brand-nasgas",
+      "name": "Nasgas",
+      "slug": "nasgas",
+      "description": "Heavy-gauge storage geysers, instant digital geysers, and room gas heaters in Pakistan.",
+      "is_active": true
+    },
+    {
+      "id": "brand-superasia",
+      "name": "Super Asia",
+      "slug": "super-asia",
+      "description": "Pakistan's trusted choice for instant water heaters, standalone cloth dryers, and room coolers.",
+      "is_active": true
+    },
+    {
+      "id": "brand-delonghi",
+      "name": "DeLonghi",
+      "slug": "delonghi",
+      "description": "European-engineered silent oil-filled room radiators and premium winter heating tech.",
+      "is_active": true
+    },
+    {
+      "id": "brand-westpoint",
+      "name": "Westpoint",
+      "slug": "westpoint",
+      "description": "Safety-certified ceramic fan heaters, halogen heaters, and home appliances.",
+      "is_active": true
+    },
+    {
+      "id": "brand-anex",
+      "name": "Anex",
+      "slug": "anex",
+      "description": "Electric heaters, rapid kettles, digital microwave ovens, and kitchen tech with 2-year warranty.",
+      "is_active": true
+    },
+    {
+      "id": "brand-dawlance",
+      "name": "Dawlance",
+      "slug": "dawlance",
+      "description": "Heated front-load washers, inverter refrigerators, and ACs with 12-year warranties.",
+      "is_active": true
+    },
+    {
+      "id": "brand-haier",
+      "name": "Haier",
+      "slug": "haier",
+      "description": "Shock-proof electric geysers, direct-motion inverter washer-dryers, refrigerators, and ACs.",
+      "is_active": true
+    },
+    {
+      "id": "brand-xiaomi",
+      "name": "Xiaomi",
+      "slug": "xiaomi",
+      "description": "True HEPA smart air purifiers & humidifiers for Pakistan's winter smog season.",
+      "is_active": true
+    },
+    {
+      "id": "brand-gree",
+      "name": "Gree",
+      "slug": "gree",
+      "description": "Heavy-duty Heat & Cool DC inverter split air conditioners for summer and winter climate control.",
+      "is_active": true
+    },
+    {
+      "id": "brand-kenwood",
+      "name": "Kenwood",
+      "slug": "kenwood",
+      "description": "Premium inverter air conditioners, electric kettles, and food processors.",
+      "is_active": true
+    },
+    {
+      "id": "brand-homage",
+      "name": "Homage",
+      "slug": "homage",
+      "description": "Hot & cold 3-tap glass-door water dispensers and home power solutions.",
+      "is_active": true
+    },
+    {
+      "id": "brand-tcl",
+      "name": "TCL",
+      "slug": "tcl",
+      "description": "4K UHD Google Smart LED and QLED televisions.",
+      "is_active": true
+    },
+    {
+      "id": "brand-boss",
+      "name": "Boss",
+      "slug": "boss",
+      "description": "Heavy-duty desert and solar room air coolers.",
+      "is_active": true
+    }
+  ],
+  "banners": [
+    {
+      "id": "banner-hero-1",
+      "title": "Winter Heating & Comfort Appliances.",
+      "subtitle": "Winter Season 2026 • Official Dealership",
+      "description": "Stay warm with genuine Nasgas & Canon instant geysers, DeLonghi oil radiators, smog purifiers, clothes dryers, and Heat & Cool inverter ACs.",
+      "image_url": "/uploads/catalog/room-heater.svg",
+      "image_public_id": "local:catalog/room-heater.svg",
+      "cta_text": "Shop Winter Deals",
+      "cta_url": "/shop",
+      "position": "HERO",
+      "sort_order": 1,
+      "is_active": true
+    },
+    {
+      "id": "banner-flash-1",
+      "title": "Instant & Electric Geysers",
+      "subtitle": "WINTER ESSENTIALS",
+      "description": "Zero-pressure gas & shock-proof electric storage water heaters.",
+      "image_url": "/uploads/catalog/geyser.jpg",
+      "image_public_id": "local:catalog/geyser.jpg",
+      "cta_text": "Explore Geysers",
+      "cta_url": "/shop?category=geysers",
+      "position": "PROMO_BOTTOM",
+      "sort_order": 2,
+      "is_active": true
+    },
+    {
+      "id": "banner-promo-middle",
+      "title": "Winter Laundry Dryers & Smog Care",
+      "subtitle": "Seasonal Winter Savings",
+      "description": "Dry winter laundry in minutes with Dawlance Heated Washers & Super Asia Spinners, and protect indoor air with Xiaomi True HEPA Purifiers.",
+      "image_url": "/uploads/catalog/washing-machine.jpg",
+      "image_public_id": "local:catalog/washing-machine.jpg",
+      "cta_text": "Explore Winter Collection",
+      "cta_url": "/shop?category=washing-machines",
+      "position": "PROMO_MIDDLE",
+      "sort_order": 3,
+      "is_active": true
+    }
+  ],
+  "products": [],
+  "settings": {},
+  "content": {},
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "Are all winter geysers, heaters, and appliances at Zlaviya Store 100% genuine?",
+      "answer": "Yes. Every geyser, room heater, clothes dryer, and appliance sold on Zlaviya Store is factory-sealed with verified manufacturer serial numbers and official Pakistani warranty cards from Canon, Nasgas, Super Asia, DeLonghi, Dawlance, and Haier.",
+      "category": "Warranty & Authenticity",
+      "display_order": 1,
+      "is_active": true
+    },
+    {
+      "id": "faq-2",
+      "question": "Should I buy an Instant Gas Geyser or a Fast Electric Geyser for Pakistani winters?",
+      "answer": "If your area has reliable Sui gas pressure, Instant Gas Geysers (Nasgas DG-601, Canon IGWH-24DD, Super Asia GH-510Di) heat water on demand with zero standby cost. If you experience winter gas load-shedding, an Electric Storage Geyser (Canon FEWH-50LY or Haier ES30V-Q1) guarantees hot water 24/7.",
+      "category": "Winter Buying Guide",
+      "display_order": 2,
+      "is_active": true
+    },
+    {
+      "id": "faq-3",
+      "question": "Which room heater is safest for overnight bedroom use without drying the air?",
+      "answer": "The DeLonghi TRRS0920 9-Fin Silent Oil-Filled Radiator provides steady silent warmth without fan noise or dry air. For gas heating, choose models with Oxygen Depletion Sensors (ODS) such as the Canon 815-S, keeping slight room ventilation.",
+      "category": "Room Heaters",
+      "display_order": 3,
+      "is_active": true
+    },
+    {
+      "id": "faq-4",
+      "question": "How does nationwide delivery work across Pakistan?",
+      "answer": "We dispatch appliances securely via insured logistics across Lahore, Karachi, Islamabad, Rawalpindi, Faisalabad, Multan, Peshawar, and all major cities in Pakistan within 2–5 working days.",
+      "category": "Shipping & Delivery",
+      "display_order": 4,
+      "is_active": true
+    }
+  ]
+}
